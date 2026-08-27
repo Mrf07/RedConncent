@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cash Advance V1.2",
+  "description": "Cash Advance for Red Connect Team",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

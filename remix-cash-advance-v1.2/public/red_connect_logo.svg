@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420">
+  <g transform="translate(10, 10)">
+    <!-- Interlocking C's -->
+    <!-- Left Red C -->
+    <path d="M 180 60 C 100 60, 40 115, 40 200 C 40 285, 100 340, 180 340 C 220 340, 250 325, 270 298 L 222 258 C 208 272, 195 282, 175 282 C 130 282, 98 248, 98 200 C 98 152, 130 118, 175 118 C 195 118, 208 128, 222 142 L 270 102 C 250 75, 220 60, 180 60 Z" fill="#E30613"/>
+    
+    <!-- Center Red Pill Connector -->
+    <rect x="160" y="176" width="160" height="48" rx="24" ry="24" fill="#E30613"/>
+
+    <!-- Right Black C -->
+    <path d="M 270 102 C 290 75, 320 60, 360 60 C 440 60, 500 115, 500 200 C 500 285, 440 340, 360 340 C 320 340, 290 325, 270 298 L 318 258 C 332 272, 345 282, 365 282 C 410 282, 442 248, 442 200 C 442 152, 410 118, 365 118 C 345 118, 332 128, 318 142 L 270 102 Z" fill="#1C1C1E"/>
+
+    <!-- Text: RED CONNECT -->
+    <text x="270" y="380" text-anchor="middle" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="44" letter-spacing="3">
+      <tspan fill="#E30613">RED </tspan>
+      <tspan fill="#1C1C1E">CONNECT</tspan>
+    </text>
+
+    <!-- Divider line with dot -->
+    <line x1="50" y1="398" x2="245" y2="398" stroke="#E30613" stroke-width="2.5"/>
+    <circle cx="270" cy="398" r="6" fill="#E30613"/>
+    <line x1="295" y1="398" x2="490" y2="398" stroke="#E30613" stroke-width="2.5"/>
+
+    <!-- Tagline -->
+    <text x="270" y="420" text-anchor="middle" fill="#1C1C1E" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="3">
+      CONNECTING IDEAS, CREATING IMPACT
+    </text>
+  </g>
+</svg>

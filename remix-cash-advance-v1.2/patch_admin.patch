@@ -1,0 +1,12 @@
+--- src/components/AdminDashboard.tsx
++++ src/components/AdminDashboard.tsx
+@@ -1004,8 +1004,9 @@
+                 </div>
+                 <div>
+-                  <label className="block mb-1">Client</label>
++                  <label className="block mb-1">Klien *</label>
+                   <input
++                    required
+                     type="text"
+                     value={requestFormData.client}
+                     onChange={e => setRequestFormData({ ...requestFormData, client: e.target.value })}

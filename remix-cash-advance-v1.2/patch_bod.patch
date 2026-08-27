@@ -1,0 +1,12 @@
+--- src/components/BodDashboard.tsx
++++ src/components/BodDashboard.tsx
+@@ -235,7 +235,8 @@
+           </p>
+         </div>
+       ) : (
+-        <div className="space-y-4">
++        <>
++        <div className="space-y-4 md:hidden">
+           {filteredRequests.map(req => {
+             const approvalsSummary = req.approvalsSummary || [
+               { bodOrder: 1, decision: 'pending' },
